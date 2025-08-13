@@ -1,0 +1,7 @@
+conditional programming:
+Tax calculation
+farmer problem
+
+*Studentresult problem
+*Check if a year is leap year
+*Check if a number is perfect square

@@ -1,0 +1,4 @@
+output formatting
+why in python we donot have increment or decrement
+learn about __main__
+pep3 icon

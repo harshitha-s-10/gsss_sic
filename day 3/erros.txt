@@ -1,0 +1,18 @@
+name error:
+  Occurs when you try to use a variable or function that hasn’t been defined yet.
+  print(score)
+  NameError: name 'score' is not defined
+
+index error:
+  Happens when you try to access an index that doesn't exist in a list (or string)
+  numbers = [10, 20, 30]
+  print(numbers[5])
+
+syntax error:
+  Occurs when Python code has a grammatical mistake — like a missing colon, bracket, or wrong indentation.
+  if 10 > 5
+    print("Ten is greater")
+  ":" missing after if
+
+value error :
+   int(sys.argv[0]) = math_table.py since its a string it gives invalid literal for int()
