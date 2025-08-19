@@ -16,3 +16,6 @@ syntax error:
 
 value error :
    int(sys.argv[0]) = math_table.py since its a string it gives invalid literal for int()
+
+Slicing:
+In slicing we get 3 things range,length and the jump

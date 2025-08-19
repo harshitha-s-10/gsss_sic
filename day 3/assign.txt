@@ -2,3 +2,6 @@ output formatting
 why in python we donot have increment or decrement
 learn about __main__
 pep3 icon
+for what purpose of argv
+why argv[0] store the filename
+why there is no implicit type casting
