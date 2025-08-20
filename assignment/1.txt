@@ -44,3 +44,5 @@ pop() ==> remove element to rear and return element
 extend() ==> add element of list to rear and return none
 
 sort is a mutator not accessor
+
+Accept a number from the user and find the next possible smallest number which is bigger than the given number having all the digits of given number
